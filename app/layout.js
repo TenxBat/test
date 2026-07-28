@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Movie App",
-  description: "My movie project",
+  title: "Unegui Clone",
+  description: "Онлайн зар сурталчилгааны сайт",
 };
 
 export default function RootLayout({ children }) {
